@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>記憶ゲーム - Memory Game</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header>
+    <h1>記憶ゲーム - Memory Game</h1>
+    <div class="stats">
+      <span>手数: <strong id="moves">0</strong></span>
+      <span>時間: <strong id="time">00:00</strong></span>
+      <span>ペア: <strong id="pairs">0</strong></span>
+      <button id="restartBtn">リセット</button>
+    </div>
+  </header>
+
+  <main id="game-board" class="board"></main>
+
+  <!-- Modal de victoria -->
+  <div id="victory" class="modal hidden" aria-hidden="true">
+    <div class="modal-box">
+      <h2>¡Ganaste! 🎉</h2>
+      <p>Movimientos: <strong id="finalMoves"></strong></p>
+      <p>Tiempo: <strong id="finalTime"></strong></p>
+      <button id="playAgain">Jugar otra vez</button>
+    </div>
+  </div>
+
+  <!-- Área para pétalos -->
+  <div id="petal-area" class="petal-area"></div>
+
+  <!-- 🎧 Sonidos -->
+  <audio id="sfx-flip"  src=""  preload="auto"></audio>
+  <audio id="sfx-match" src="./sound/match.wav" preload="auto"></audio>
+  <audio id="sfx-fail"  src="./sound/fail.mp3"  preload="auto"></audio>
+  <audio id="sfx-win"   src="./sound/win.wav"   preload="auto"></audio>
+
+  <script src="./main.js"></script>
+</body>
+</html>
